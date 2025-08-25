@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AlarmManager</string>
+    <string name="notification_permission_required">Permission is required for alarm notification. Go to settings and allow \'Notification\' permission</string>
+    <string name="delete_item">Delete item?</string>
+    <string name="are_you_sure_delete">Are you sure want to delete alarm?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>
